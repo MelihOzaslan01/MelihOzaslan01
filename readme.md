@@ -1,56 +1,44 @@
-# Hello there 👋, I'm Melih
+# Hi, I'm Melih 👋
 
-I build intelligent automation systems by combining RPA, backend engineering, AI, and analytics to optimize enterprise operations and business processes.
+I build intelligent automation systems: RPA, backend engineering, and AI combined to run enterprise operations at scale.
 
-My expertise spans across .NET, C#, Python, SQL, and enterprise automation technologies such as UiPath, SAP, Outlook, and Excel automation. I focus on designing scalable backend services, orchestration systems, observability solutions, and AI-assisted platforms that improve operational efficiency and decision-making.
+I previously designed and ran a production orchestrator for **80+ RPA bots** on a SQL-backed queue. Today I work on .NET backend services, orchestration and observability for automation, and AI-assisted platforms built around real business processes.
 
-Currently, I’m working on:
-- AI-powered automation systems
-- Enterprise RPA orchestration & monitoring platforms
-- Intelligent forecasting and decision-support solutions
-- AI governance and automation architecture
-- Dashboard and analytics systems for operational excellence
+## ⭐ Featured project
 
-I enjoy transforming complex business operations into scalable, maintainable, and intelligent software systems.
+### [FlowForge](https://github.com/MelihOzaslan01/flowforge): distributed job orchestration in .NET 9
 
-## ⚙️ Tech Stack
+My redesign of that production orchestrator for distributed scale, built from scratch.
 
-### Backend & Architecture
-.NET 8/9 • ASP.NET Core • SignalR • REST API • Quartz.NET • SQL Server
+- **Kafka** (KRaft) messaging with a transactional **Outbox** and an **Inbox** for idempotent, at-least-once consumers
+- **Choreography Saga** with a reverse compensation chain, retry and DLQ
+- **Kubernetes** HPA (2→6 workers) and a pod-kill failover demo
+- Structured logs to **Elasticsearch / Kibana**
+- **Testcontainers** integration tests against real Kafka and PostgreSQL, CI on GitHub Actions
+- Three [architecture decision records](https://github.com/MelihOzaslan01/flowforge/tree/main/docs/adr) on the trade-offs
 
-### Automation & RPA
-UiPath • SAP Automation • Outlook/Excel Automation • Workflow Orchestration
+## 🏢 Production work (private, can be demoed in an interview)
 
-### AI & Analytics
-Python • Local LLMs • OCR/VLM • Forecasting Systems • Power BI
+| Project | What it does |
+|---|---|
+| **RPA Monitoring Dashboard** | Health tracking, analytics and operational reporting for robotic processes |
+| **AI Forecasting Platform** | Spare-part demand forecasting from historical operational data |
+| **Customer Relations AI** | Complaint analysis and classification with local LLM pipelines |
+| **ATS & Recruitment Platform** | Candidate evaluation and recruitment workflow with automation integrations |
 
-### DevOps & Tools
-Docker • Git • Linux • macOS • Serilog • Postman
+## ⚙️ Tech stack
 
-## 🚀 Current Focus
+- **Backend & architecture:** C# • .NET 8/9 • ASP.NET Core • Blazor • SignalR • REST • Quartz.NET • EF Core
+- **Distributed systems:** Kafka • Outbox/Saga patterns • Docker • Kubernetes
+- **Data:** SQL Server • PostgreSQL • Elasticsearch • Power BI
+- **Automation & RPA:** UiPath • SAP automation • Outlook/Excel automation • workflow orchestration
+- **AI:** Python • local LLMs • OCR/VLM • forecasting
+- **Quality & ops:** xUnit • Testcontainers • GitHub Actions • Serilog • Linux
 
-- Building enterprise-grade automation ecosystems
-- AI-assisted operational intelligence systems
-- Intelligent forecasting & decision-support platforms
-- RPA observability and orchestration architectures
-- AI governance & enterprise AI transformation
+## 🧠 How I work
 
-## 📌 Highlight Projects
+I care about the parts of automation that usually get skipped: observability, failure recovery, and being honest about guarantees (at-least-once plus idempotency, not "exactly-once" on paper). I write down the trade-offs as ADRs so the next engineer knows *why*, not just *what*.
 
-### RPA Monitoring Dashboard
-Enterprise monitoring dashboard for robotic processes with analytics, health tracking, and operational reporting.
+---
 
-### AI Forecasting Platform
-Decision-support system for spare-part demand forecasting using AI and historical operational data.
-
-### Customer Relations AI
-AI-powered complaint analysis and classification system using local LLM pipelines.
-
-### ATS & Recruitment Platform
-Modern recruitment and candidate evaluation platform with automation integrations.
-
-## 🧠 Engineering Philosophy
-
-I enjoy building scalable systems that combine automation, backend engineering, AI, and operational analytics.
-
-My focus is not only creating automations, but also designing sustainable ecosystems with observability, orchestration, resilience, and business impact in mind.
+📫 [LinkedIn](https://www.linkedin.com/in/melih-%C3%B6zaslan/) • İstanbul
