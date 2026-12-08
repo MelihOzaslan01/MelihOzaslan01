@@ -41,4 +41,4 @@ I care about the parts of automation that usually get skipped: observability, fa
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/melih-%C3%B6zaslan/) • İstanbul
+📫 [LinkedIn](https://www.linkedin.com/in/melih-ozaslan/) • İstanbul
